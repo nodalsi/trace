@@ -1,3 +1,5 @@
+<p align="center"><img src="media/nodal-trace.png" alt="Trace, concept preview: the sentence "Keep 500 USDG ready and earn on the rest." becomes a plan of steps (keep 500 USDG, lend the rest, rewards to savings) ending in review and sign. Status: in development, opens after launch." width="100%"></p>
+
 # Trace
 
 *In development · opens after launch*
