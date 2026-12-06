@@ -1,4 +1,4 @@
-<p align="center"><img src="media/nodal-trace.png" alt="Trace, concept preview: the sentence "Keep 500 USDG ready and earn on the rest." becomes a plan of steps (keep 500 USDG, lend the rest, rewards to savings) ending in review and sign. Status: in development, opens after launch." width="100%"></p>
+<p align="center"><img src="media/trace-hero.webp" alt="Screenshot of nodaltrace.si: the headline "One connection. An entire financial system.", the Trace command bar with "Keep 500 USDG ready and earn on the rest." and the plan panel (keep 500 USDG, lend the rest, rewards to savings, review and sign), with Guard blocking an unlimited approval. Concept preview." width="100%"></p>
 
 # Trace
 
@@ -12,6 +12,8 @@ What you ask becomes steps, simulated first. One sentence in, a signed system ou
 2. **Trace builds it.** The sentence becomes steps, simulated first.
 3. **Guard checks it.** An unlimited approval never gets through.
 4. **You sign it.** Every step, in your own wallet.
+
+<p align="center"><img src="media/trace-story.webp" alt="Screenshot of nodaltrace.si/trace: "One sentence in. A signed system out." with the four steps (tell Trace, Trace builds it, Guard checks it, you sign it) and a concept preview of a new system ending in "Sign in your wallet"." width="100%"></p>
 
 ---
 
